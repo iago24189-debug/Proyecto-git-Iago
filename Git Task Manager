@@ -1,0 +1,8 @@
+# Abre tu terminal y navega a donde quieras crear el proyecto
+cd ~/Documentos  # o la ruta que prefieras
+
+# Crea la carpeta del proyecto
+mkdir TaskManager
+
+# Entra en la carpeta
+cd TaskManager
